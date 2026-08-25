@@ -20,6 +20,10 @@ app for private, on-device writing.
   <a href="https://github.com/neonforestmist/SmolGPT-Fables/blob/main/LICENSE"><img src="https://img.shields.io/badge/Code-Apache%202.0-dc2626?logo=apache&logoColor=white" alt="Apache 2.0 license"></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/neonforestmist/SmolGPT-Fables-iOS"><img src="https://raw.githubusercontent.com/neonforestmist/SmolGPT-Fables-iOS/main/docs/smolgpt-fables-banner.png" alt="SmolGPT-Fables watercolor banner with butterflies" width="100%"></a>
+</p>
+
 ## Model variants
 
 | Variant | Size | Format | Best for |
