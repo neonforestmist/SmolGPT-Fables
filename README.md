@@ -95,26 +95,69 @@ and generates locally.
 
 ## 6. Examples from the hosted Studio
 
-These three representative cards use real opening excerpts from SmolGPT-Fables
-v1 generations in the Studio's **Examples** tab. They are stacked for easy
-reading: two three-scene stories and one six-scene story. The hosted Studio
-contains six complete examples in total.
+These three representative cards show complete, captured outputs from
+SmolGPT-Fables v1 generations in the Studio's **Examples** tab. They are
+stacked for easy reading: two three-scene stories and one six-scene story. The
+hosted Studio contains six complete examples in total.
 
-<table>
-  <tr>
-    <td width="100%" valign="top"><strong>The Names of Stars</strong><br><em>Romance · 3 scenes</em><br><small>Mara Vale · Ilyan Rook<br>“The cliffside observatory above the winter port held a brass compass...”</small></td>
-  </tr>
-  <tr>
-    <td width="100%" valign="top"><strong>The Last Crossing</strong><br><em>Folklore · 3 scenes</em><br><small>Orra · the fox<br>“The braided river where crossings are paid for with useful stories swirled in mist...”</small></td>
-  </tr>
-  <tr>
-    <td width="100%" valign="top"><strong>The Teapot at Number Nine</strong><br><em>Cozy fantasy · 6 scenes</em><br><small>Mina Bell · Pip<br>“The tiny row house where the teapot remembered every neighbor’s favorite song...”</small></td>
-  </tr>
-</table>
+<details open>
+<summary><strong>The Names of Stars</strong> · Romance · 3 scenes · Mara Vale, Ilyan Rook</summary>
 
-Each excerpt is taken from the first scene of a complete generation; the
-examples are presented as observed output, not a promise that every prompt will
-use the same words.
+```markdown
+### Scene 01:
+The cliffside observatory above the winter port held a brass compass, its needle trembling in the cold air. Mara Vale, a rival mapmaker, stood beside the window, her eyes fixed on the stars streaming across the sky. Ilyan Rook, her counterpart, stood at the edge of the room, his gaze fixed on the map spread out before him. The air was thick with tension, as the two mapmakers knew that the season when stars changed their names would soon arrive, and with it, the chance to claim the greatest prize in the world of cartography.
+
+### Scene 02:
+As the night wore on, Mara and Ilyan found themselves drawn to the same corner of the room, where a single, unmarked map lay spread out before them. The map was old, its ink faded to a deep brown, but it was clear that it had been drawn by a master hand. Mara and Ilyan both knew that the map was the key to unlocking the greatest prize in the world of cartography, and they both knew that they had to have it.
+
+### Scene 03:
+As the night wore on, Mara and Ilyan found themselves engaged in a heated debate over the map. Mara argued that the map was too old to be of any use, while Ilyan argued that the map was too valuable to be shared. The debate raged on, with neither side willing to back down. But just as it seemed that the debate would never end, a sudden movement caught everyone's eye.
+```
+</details>
+
+<details open>
+<summary><strong>The Last Crossing</strong> · Folklore · 3 scenes · Orra and the fox</summary>
+
+```markdown
+# The Last Crossing
+
+### Scene 01:
+The braided river where crossings are paid for with useful stories swirled in mist as Orra stepped aboard her ferry. Frost creaked beneath the lantern, and she counted the last passenger before river freeze - a fox carrying a village's missing shadow. Its fur shimmered like moonlight, and its eyes gleamed with ancient wisdom.
+
+### Scene 02:
+Orra learned the shadow belonged to the village. It had been lost in the chaos of harvest, when laughter and tears mingled in the wind. The fox sat beside her, its paws brushing the edge of the bell that hummed softly, echoing the village's heartbeat. She realized the crossing was not just a journey but a gift.
+
+### Scene 03:
+As the river froze, Orra set the fox ashore, the shadow unfolding from its mouth like a wing. The fox vanished into the ice, leaving behind the bell and the memory of the village's joy. Orra watched as the river reshaped itself around them, and the story returned home.
+```
+</details>
+
+<details open>
+<summary><strong>The Teapot at Number Nine</strong> · Cozy fantasy · 6 scenes · Mina Bell, Pip</summary>
+
+```markdown
+### Scene 01:
+The tiny row house where the teapot remembered every neighbor's favorite song held its breath as Mina Bell entered. She had returned the borrowed teapot, but the house's annual porch supper was already in full swing. The teapot, its china glinting in the soft light, seemed to be watching Mina with a quiet curiosity.
+
+### Scene 02:
+As Mina approached the porch, the teapot began to sing. Its voice was low and melodious, filling the air with the scent of old china and fresh tea. The neighbors, who had been chatting and laughing, paused in their conversation, their faces filled with wonder.
+
+### Scene 03:
+Mina stood frozen, her eyes fixed on the teapot as it sang. She had never seen anything like it before. The teapot, sensing her wonder, continued to sing, its voice growing louder and more vibrant with each passing moment.
+
+### Scene 04:
+As the teapot sang, the porch supper began to take shape. The neighbors, who had been watching Mina with curiosity, began to gather around the teapot, their faces filled with wonder. The teapot, sensing their excitement, continued to sing, its voice growing louder and more vibrant with each passing moment.
+
+### Scene 05:
+As the teapot sang, the neighbors began to share stories and laughter. The teapot, sensing their joy, continued to sing, its voice growing louder and more vibrant with each passing moment. Mina, who had been watching the scene unfold, felt a sense of wonder and connection that she had never felt before.
+
+### Scene 06:
+As the teapot sang, the neighbors began to disperse, each carrying a small piece of the teapot's magic. Mina, who had been watching the scene unfold, felt a sense of wonder and connection that she had never felt before. She knew that she would carry the teapot's magic with her always, and that she would never forget the sense of wonder and connection that it had brought into her life.
+```
+</details>
+
+These are observed generations from the published v1 revision, not promises that
+every prompt will use the same words.
 
 ## 7. Training and provenance
 
