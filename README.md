@@ -13,18 +13,15 @@
   <a href="https://github.com/neonforestmist/SmolGPT-Fables/blob/main/LICENSE"><img src="https://img.shields.io/badge/Code-Apache%202.0-dc2626?logo=apache&logoColor=white" alt="Apache 2.0 license"></a>
 </p>
 
-## 1. Overview
+## 1. About SmolGPT-Fables
 
-SmolGPT-Fables turns a simple story idea into a short, structured fable. It is
-designed for readable one-to-six-scene stories with named characters, clear
-settings, and an ending target.
+SmolGPT-Fables v1 is a compact 1.71B-parameter story-writing model adapted
+from SmolLM2. It turns a simple idea into a readable one-to-six-scene fable
+with named characters, clear settings, and an ending target.
 
-This repository is the public GitHub home for the SmolGPT-Fables v1 model card,
-story-focused evaluations, and reproducible benchmark scripts. The canonical
-Hugging Face card is [neonforestmist/smolgpt-fables](https://huggingface.co/neonforestmist/smolgpt-fables).
-Try the hosted [SmolGPT-Fable-Studio](https://huggingface.co/spaces/neonforestmist/SmolGPT-Fable-Studio),
-or use the [SmolGPT-Fables-iOS](https://github.com/neonforestmist/SmolGPT-Fables-iOS)
-app for private, on-device writing.
+Use the [Hugging Face model](https://huggingface.co/neonforestmist/smolgpt-fables),
+try the hosted [SmolGPT-Fable-Studio](https://huggingface.co/spaces/neonforestmist/SmolGPT-Fable-Studio),
+or write privately on-device with the [SmolGPT-Fables-iOS app](https://github.com/neonforestmist/SmolGPT-Fables-iOS).
 
 ## 2. Model variants
 
