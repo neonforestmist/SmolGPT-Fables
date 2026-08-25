@@ -96,14 +96,19 @@ and generates locally.
 ## 6. Examples from the hosted Studio
 
 These three representative cards use real opening excerpts from SmolGPT-Fables
-v1 generations in the Studio's **Examples** tab. The hosted Studio contains six
-complete examples; this card keeps three snapshots for a quick read.
+v1 generations in the Studio's **Examples** tab. They are stacked for easy
+reading: two three-scene stories and one six-scene story. The hosted Studio
+contains six complete examples in total.
 
 <table>
   <tr>
-    <td width="33%" valign="top"><strong>The Names of Stars</strong><br><em>Romance · 3 scenes</em><br><small>Mara Vale · Ilyan Rook<br>“The cliffside observatory above the winter port held a brass compass...”</small></td>
-    <td width="33%" valign="top"><strong>The Last Crossing</strong><br><em>Folklore · 3 scenes</em><br><small>Orra · the fox<br>“The braided river where crossings are paid for with useful stories swirled in mist...”</small></td>
-    <td width="33%" valign="top"><strong>The Teapot at Number Nine</strong><br><em>Cozy fantasy · 6 scenes</em><br><small>Mina Bell · Pip<br>“The tiny row house where the teapot remembered every neighbor’s favorite song...”</small></td>
+    <td width="100%" valign="top"><strong>The Names of Stars</strong><br><em>Romance · 3 scenes</em><br><small>Mara Vale · Ilyan Rook<br>“The cliffside observatory above the winter port held a brass compass...”</small></td>
+  </tr>
+  <tr>
+    <td width="100%" valign="top"><strong>The Last Crossing</strong><br><em>Folklore · 3 scenes</em><br><small>Orra · the fox<br>“The braided river where crossings are paid for with useful stories swirled in mist...”</small></td>
+  </tr>
+  <tr>
+    <td width="100%" valign="top"><strong>The Teapot at Number Nine</strong><br><em>Cozy fantasy · 6 scenes</em><br><small>Mina Bell · Pip<br>“The tiny row house where the teapot remembered every neighbor’s favorite song...”</small></td>
   </tr>
 </table>
 
