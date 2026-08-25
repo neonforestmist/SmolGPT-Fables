@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "kind": "smolgpt_fables_general_benchmark",
+  "run_started_utc": "2026-08-25T04:03:51.077236+00:00",
+  "run_finished_utc": "2026-08-25T04:33:47.647140+00:00",
+  "modal": {
+    "gpu": "A10G",
+    "cuda_device": "NVIDIA A10",
+    "dtype": "bfloat16"
+  },
+  "harness": {
+    "name": "lm-evaluation-harness",
+    "version": "0.4.9",
+    "num_fewshot": 0,
+    "apply_chat_template": true,
+    "tasks": [
+      "ifeval",
+      "hellaswag",
+      "arc_easy",
+      "piqa",
+      "winogrande",
+      "mmlu"
+    ],
+    "limit_per_task": 64,
+    "metric_selection": {
+      "ifeval": "inst_level_strict_acc",
+      "hellaswag": "acc_norm",
+      "arc_easy": "acc_norm",
+      "piqa": "acc_norm",
+      "winogrande": "acc",
+      "mmlu": "acc"
+    }
+  },
+  "method_note": "All three pinned revisions were evaluated in one Modal A10G job with the same zero-shot harness configuration and a fixed 64-example cap per task. MMLU expands that cap across its subject tasks. This is a measured directional comparison, not a full-test-set leaderboard run.",
+  "models": {
+    "smolgpt_fables_v1": {
+      "label": "SmolGPT-Fables v1",
+      "repo": "neonforestmist/smolgpt-fables",
+      "revision": "4245b8a4359e4490be58aaf8ac919dc371b6570e",
+      "scores": {
+        "ifeval_inst_strict": 0.5454545454545454,
+        "hellaswag_acc_norm": 0.625,
+        "arc_easy_acc_norm": 0.671875,
+        "piqa_acc_norm": 0.6875,
+        "winogrande_acc": 0.625,
+        "mmlu_acc": 0.4876644736842105
+      }
+    },
+    "smollm2_1_7b_instruct": {
+      "label": "SmolLM2 1.7B Instruct",
+      "repo": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "revision": "31b70e2e869a7173562077fd711b654946d38674",
+      "scores": {
+        "ifeval_inst_strict": 0.5959595959595959,
+        "hellaswag_acc_norm": 0.671875,
+        "arc_easy_acc_norm": 0.671875,
+        "piqa_acc_norm": 0.71875,
+        "winogrande_acc": 0.671875,
+        "mmlu_acc": 0.5043859649122807
+      }
+    },
+    "qwen2_5_1_5b_instruct": {
+      "label": "Qwen2.5 1.5B Instruct",
+      "repo": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "scores": {
+        "ifeval_inst_strict": 0.5353535353535354,
+        "hellaswag_acc_norm": 0.546875,
+        "arc_easy_acc_norm": 0.546875,
+        "piqa_acc_norm": 0.734375,
+        "winogrande_acc": 0.65625,
+        "mmlu_acc": 0.6011513157894737
+      }
+    }
+  }
+}
+
