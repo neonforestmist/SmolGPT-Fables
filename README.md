@@ -93,48 +93,28 @@ The [reference iOS implementation](https://github.com/neonforestmist/SmolGPT-Fab
 downloads the Core ML package once, verifies checksums, compiles it on-device,
 and generates locally.
 
-## 6. Prompt and output from the hosted model
+## 6. Examples from the hosted Studio
 
-### Input
+These six compact cards use real opening excerpts from SmolGPT-Fables v1
+generations in the Studio's **Examples** tab. The full stories remain available
+there without making this card unnecessarily long.
 
-```text
-Story idea: Two rival mapmakers must share one observatory during the season when stars change their names.
-Genre: Romance
-Scenes: 3
+<table>
+  <tr>
+    <td width="33%" valign="top"><strong>The Names of Stars</strong><br><em>Romance · 3 scenes</em><br><small>Mara Vale · Ilyan Rook<br>“The cliffside observatory above the winter port held a brass compass...”</small></td>
+    <td width="33%" valign="top"><strong>The Rain Archive</strong><br><em>Solarpunk · 3 scenes</em><br><small>Sef Arin · Nadi Pell<br>“The copper gutter of the cooperative city gleamed in the morning light...”</small></td>
+    <td width="33%" valign="top"><strong>The Last Crossing</strong><br><em>Folklore · 3 scenes</em><br><small>Orra · the fox<br>“The braided river where crossings are paid for with useful stories swirled in mist...”</small></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><strong>The Blue Lantern Ledger</strong><br><em>Detective noir · 6 scenes</em><br><small>Nell Mercer · Jonas Pike<br>“The rain-glossed harbor district where every streetlamp burned blue held a secret...”</small></td>
+    <td width="33%" valign="top"><strong>The Crown of Small Things</strong><br><em>High fantasy · 6 scenes</em><br><small>Elian Thorn · Queen Sera<br>“The mountain kingdom’s bridges were woven from living silver...”</small></td>
+    <td width="33%" valign="top"><strong>The Teapot at Number Nine</strong><br><em>Cozy fantasy · 6 scenes</em><br><small>Mina Bell · Pip<br>“The tiny row house where the teapot remembered every neighbor’s favorite song...”</small></td>
+  </tr>
+</table>
 
-Name: Mara
-About them: A careful mapmaker who wants credit for her work.
-
-Name: Ilyan
-About them: A wandering artist looking for a home.
-
-Setting: A cliffside observatory above a winter port.
-Important moments: The star charts begin changing; Mara and Ilyan discover a shared error; they publish the corrected map together.
-Details: Include a brass compass and snow on the observatory glass. Avoid a tragic ending.
-Ending: Hopeful, with their work and trust made public.
-```
-
-### Actual SmolGPT-Fables v1 output
-
-```markdown
-# The Names of Stars
-
-### Scene 01:
-A cliffside observatory above a winter port held the brass compass, its needle twitching as if sensing the shifting constellations. Mara adjusted her map, her fingers brushing the parchment with precision. Ilyan, his easel tucked under an arm, watched the sky darkening below. The stars had changed their names - Mara's charts now matched Ilyan's sketches.
-
-### Scene 02:
-They discovered a shared error in the data, their hands touching as they realized the same mistake had been made by both. Mara hesitated, her breath catching in her throat. Ilyan met her gaze, his eyes warm and steady. Together, they plotted the corrections on the paper, the star charts aligning once more.
-
-### Scene 03:
-The corrected map was published alongside Mara's name, its beauty and accuracy a testament to their partnership. Ilyan smiled, his brush poised over a new canvas, ready to start anew. They had found trust in each other, and their work would be remembered as one, not two.
-```
-
-This is a real three-scene generation from the hosted Studio at the published
-SmolGPT-Fables v1 revision. It is included as an example of observed output,
-not a promise that every prompt will use the same words.
-
-Six complete generations are shown in the Studio's **Examples** tab, each in a
-different genre and split between three- and six-scene stories.
+Each excerpt is taken from the first scene of a complete generation; the
+examples are presented as observed output, not a promise that every prompt will
+use the same words.
 
 ## 7. Training and provenance
 
@@ -150,7 +130,25 @@ using the [smolgpt-markdown-stories dataset](https://huggingface.co/datasets/neo
 - It is English-focused and intended for creative writing, not factual advice.
 - Review and edit generated writing before sharing it.
 
-## 9. License
+## 9. Citation
+
+If SmolGPT-Fables v1 is useful in your work, please cite the model release:
+
+```bibtex
+@misc{lozada2026smolgptfables,
+  author = {Lukas Lozada Perez},
+  title = {SmolGPT-Fables v1},
+  year = {2026},
+  howpublished = {Hugging Face model card},
+  url = {https://huggingface.co/neonforestmist/smolgpt-fables}
+}
+```
+
+For work that uses the underlying model or training data, also cite
+[SmolLM2](https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct) and the
+[smolgpt-markdown-stories dataset](https://huggingface.co/datasets/neonforestmist/smolgpt-markdown-stories).
+
+## 10. License
 
 Apache-2.0. Review the SmolLM2 model card and the dataset terms alongside this
 card when assessing use and redistribution.
