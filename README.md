@@ -95,19 +95,14 @@ and generates locally.
 
 ## 6. Examples from the hosted Studio
 
-These six compact cards use real opening excerpts from SmolGPT-Fables v1
-generations in the Studio's **Examples** tab. The full stories remain available
-there without making this card unnecessarily long.
+These three representative cards use real opening excerpts from SmolGPT-Fables
+v1 generations in the Studio's **Examples** tab. The hosted Studio contains six
+complete examples; this card keeps three snapshots for a quick read.
 
 <table>
   <tr>
     <td width="33%" valign="top"><strong>The Names of Stars</strong><br><em>Romance · 3 scenes</em><br><small>Mara Vale · Ilyan Rook<br>“The cliffside observatory above the winter port held a brass compass...”</small></td>
-    <td width="33%" valign="top"><strong>The Rain Archive</strong><br><em>Solarpunk · 3 scenes</em><br><small>Sef Arin · Nadi Pell<br>“The copper gutter of the cooperative city gleamed in the morning light...”</small></td>
     <td width="33%" valign="top"><strong>The Last Crossing</strong><br><em>Folklore · 3 scenes</em><br><small>Orra · the fox<br>“The braided river where crossings are paid for with useful stories swirled in mist...”</small></td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top"><strong>The Blue Lantern Ledger</strong><br><em>Detective noir · 6 scenes</em><br><small>Nell Mercer · Jonas Pike<br>“The rain-glossed harbor district where every streetlamp burned blue held a secret...”</small></td>
-    <td width="33%" valign="top"><strong>The Crown of Small Things</strong><br><em>High fantasy · 6 scenes</em><br><small>Elian Thorn · Queen Sera<br>“The mountain kingdom’s bridges were woven from living silver...”</small></td>
     <td width="33%" valign="top"><strong>The Teapot at Number Nine</strong><br><em>Cozy fantasy · 6 scenes</em><br><small>Mina Bell · Pip<br>“The tiny row house where the teapot remembered every neighbor’s favorite song...”</small></td>
   </tr>
 </table>
