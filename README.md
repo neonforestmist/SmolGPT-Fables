@@ -100,6 +100,31 @@ captures, and per-prompt results are in the
 report. This is a focused product measurement, not a broad language-model
 leaderboard.
 
+### 4.3 General-capability sanity check
+
+SmolGPT-Fables is specialized for structured creative-writing behavior; it is
+not intended to make SmolLM2 universally stronger at unrelated language-model
+tasks. This compact zero-shot check documents that tradeoff directly. Bold
+marks the highest measured score in each row.
+
+| Task | SmolGPT-Fables v1 | SmolLM2 1.7B Instruct | Qwen2.5 1.5B Instruct |
+|---|---:|---:|---:|
+| IFEval (instruction-level strict accuracy) | 54.55% | **59.60%** | 53.54% |
+| HellaSwag (normalized accuracy) | 62.50% | **67.19%** | 54.69% |
+| ARC Easy (normalized accuracy) | **67.19%** | **67.19%** | 54.69% |
+| PIQA (normalized accuracy) | 68.75% | 71.88% | **73.44%** |
+| WinoGrande (accuracy) | 62.50% | **67.19%** | 65.62% |
+| MMLU (accuracy) | 48.77% | 50.44% | **60.12%** |
+
+All three pinned revisions were evaluated together with
+`lm-evaluation-harness` 0.4.9, zero-shot chat templates, and a fixed 64-example
+cap per task; MMLU applies that cap across its subject tasks. These are
+directional sanity checks rather than full-test-set leaderboard results. The
+exact revisions, raw scores, hardware, and metric selection are recorded in
+[`benchmarks/smolgpt_fables_lm_eval_v1.json`](benchmarks/smolgpt_fables_lm_eval_v1.json),
+and the reproducible runner is in
+[`tools/benchmark_smolgpt_fables.py`](tools/benchmark_smolgpt_fables.py).
+
 ## 5. Core ML validation
 
 The separate Apple package passed the published conversion and numerical smoke
