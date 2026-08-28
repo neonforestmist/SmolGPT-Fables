@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    name: Python quality checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install runtime
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Import runtime libraries
+        run: python -c "import torch, transformers; print(torch.__version__, transformers.__version__)"
+
+      - name: Compile Python sources
+        run: python -m compileall -q generate.py tools tests
+
+      - name: Exercise command-line entry point
+        run: python generate.py --help
+
+      - name: Run tests
+        run: python -m unittest discover -s tests -v

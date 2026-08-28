@@ -1,29 +1,45 @@
 # SmolGPT-Fables v1
 
 <p align="center">
-  <a href="https://github.com/neonforestmist/SmolGPT-Fables-iOS"><img src="https://raw.githubusercontent.com/neonforestmist/SmolGPT-Fables-iOS/main/docs/smolgpt-fables-banner.png" alt="SmolGPT-Fables watercolor banner with butterflies" width="100%"></a>
+  <a href="https://huggingface.co/neonforestmist/smolgpt-fables"><img src="assets/banner.png" alt="SmolGPT-Fables watercolor banner with butterflies" width="100%"></a>
 </p>
+
+<p align="center"><strong>A compact 1.71B-parameter model for writing structured one-to-six-scene fables.</strong></p>
 
 <p align="center">
   <a href="https://huggingface.co/neonforestmist/smolgpt-fables"><img src="https://img.shields.io/badge/Hugging%20Face-Model-FFD21E?logo=huggingface&logoColor=black" alt="Hugging Face model"></a>
   <a href="https://huggingface.co/spaces/neonforestmist/SmolGPT-Fable-Studio"><img src="https://img.shields.io/badge/Live-ZeroGPU%20Demo-22c55e?logo=huggingface&logoColor=white" alt="Live ZeroGPU demo"></a>
   <a href="https://huggingface.co/neonforestmist/smolgpt-fables-coreml"><img src="https://img.shields.io/badge/iPhone-Core%20ML-111827?logo=apple&logoColor=white" alt="iPhone Core ML companion"></a>
   <a href="https://huggingface.co/datasets/neonforestmist/smolgpt-markdown-stories"><img src="https://img.shields.io/badge/Dataset-Training%20Stories-6b7280?logo=huggingface&logoColor=white" alt="Training stories dataset"></a>
-  <a href="https://github.com/neonforestmist/SmolGPT-Fables#core-ml-validation"><img src="https://img.shields.io/badge/Quality%20checks-passing-22c55e" alt="Quality checks passing"></a>
+  <a href="https://github.com/neonforestmist/SmolGPT-Fables/actions/workflows/ci.yml"><img src="https://github.com/neonforestmist/SmolGPT-Fables/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
   <a href="https://github.com/neonforestmist/SmolGPT-Fables/blob/main/LICENSE"><img src="https://img.shields.io/badge/Code-Apache%202.0-dc2626?logo=apache&logoColor=white" alt="Apache 2.0 license"></a>
 </p>
 
-## 1. About SmolGPT-Fables
+## 1. Choose how to run it
 
-SmolGPT-Fables v1 is a compact 1.71B-parameter story-writing model adapted
-from SmolLM2. It turns a simple idea into a readable one-to-six-scene fable
-with named characters, clear settings, and an ending target.
+| Experience | Best for | Start here |
+|---|---|---|
+| Hosted Studio | Trying the model without installing anything | [Open SmolGPT-Fable-Studio](https://huggingface.co/spaces/neonforestmist/SmolGPT-Fable-Studio) |
+| Local Transformers | Running the full model from this repository | [`python generate.py --prompt "..."`](#2-quick-start) |
+| GGUF | llama.cpp-compatible desktop runtimes | [Download `Q4_K_M`](https://huggingface.co/neonforestmist/smolgpt-fables/blob/main/SmolGPT-Fables-v1-Q4_K_M.gguf) |
+| iPhone / Apple | Private Core ML generation | [Open SmolGPT-Fables-iOS](https://github.com/neonforestmist/SmolGPT-Fables-iOS) |
 
-Use the [Hugging Face model](https://huggingface.co/neonforestmist/smolgpt-fables),
-try the hosted [SmolGPT-Fable-Studio](https://huggingface.co/spaces/neonforestmist/SmolGPT-Fable-Studio),
-or write privately on-device with the [SmolGPT-Fables-iOS app](https://github.com/neonforestmist/SmolGPT-Fables-iOS).
+## 2. Quick start
 
-## 2. Model variants
+```bash
+git clone https://github.com/neonforestmist/SmolGPT-Fables.git
+cd SmolGPT-Fables
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python generate.py --prompt "Write a three-scene folklore story about a ferryperson and a fox carrying a village's missing shadow."
+```
+
+The first local run downloads the pinned full-precision model from Hugging Face.
+Use `python generate.py --help` to select CPU, CUDA, or Apple MPS and adjust the
+generation length or sampling settings.
+
+## 3. Model variants
 
 | Variant | Size | Format | Best for |
 |---|---:|---|---|
@@ -35,10 +51,14 @@ The standard and GGUF files are published in the [main model repository](https:/
 The Apple package and tokenizer assets are published separately in the [Core ML repository](https://huggingface.co/neonforestmist/smolgpt-fables-coreml).
 All three variants represent the same 1.71B-parameter SmolGPT-Fables v1 model.
 
-## 3. Story behavior evaluation
+## 4. Evaluation
 
-This is a focused 60-prompt development evaluation of the behavior used by the
-Fable Studio. It is not a claim of broad language-model benchmark performance.
+### 4.1 Studio/product-pipeline evaluation
+
+This 60-prompt development suite exercises the Studio-shaped workflow: its
+structured story briefs, production prompt contract, generation settings, and
+behavior gates. It measures the configured product pipeline rather than the raw
+model in isolation, and it is not a broad language-model benchmark.
 
 | Check | Result |
 |---|---:|
@@ -49,15 +69,15 @@ Fable Studio. It is not a claim of broad language-model benchmark performance.
 | Minimum distinct-trigram rate | **0.8394** (target 0.8500) |
 
 The strict suite most often found incomplete causal resolution and scene-length
-misses. These results are useful signals for this product's story workflow, not
-guarantees for every prompt.
+misses. These results describe this specific Studio workflow, not guarantees for
+every prompt or every inference setup.
 
-## 4. Story-focused comparison
+### 4.2 Raw-model comparative evaluation
 
-This is the comparison that matters for the Fables Studio. All three models
-received the same ten story briefs: a mix of three- and six-scene requests,
-different genres, named characters, settings, and required story details.
-Decoding was deterministic. Bold marks the best direction in each row.
+This separate comparison sends the same ten minimal story briefs directly to
+SmolGPT-Fables, SmolLM2, and Qwen through one harness. It scores the raw decoded
+text without the Studio's product-specific behavior gates. Decoding was
+deterministic. Bold marks the best direction in each row.
 
 | Story check (10 shared briefs) | SmolGPT-Fables v1 | SmolLM2 1.7B Instruct | Qwen2.5 1.5B Instruct |
 |---|---:|---:|---:|
@@ -65,6 +85,14 @@ Decoding was deterministic. Bold marks the best direction in each row.
 | Story detail anchors retained | 12 / 20 (60%) | **14 / 20 (70%)** | **14 / 20 (70%)** |
 | Exact requested scene count | **9 / 10 (90%)** | 5 / 10 (50%) | 0 / 10 (0%) |
 | Story contract pass (names + scene count) | **5 / 10 (50%)** | 4 / 10 (40%) | 0 / 10 (0%) |
+
+#### Why the name-retention totals differ
+
+The `60 / 60` result above and the `6 / 10` result here come from different
+prompt suites, harnesses, and scoring conditions. The first evaluates the
+configured Studio/product pipeline; the second isolates raw model generations
+under a shared cross-model contract. The values answer different questions and
+should not be compared as if they came from one test run.
 
 The complete prompt suite, pinned revisions, raw SmolGPT-Fables example
 captures, and per-prompt results are in the
