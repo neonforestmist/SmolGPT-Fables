@@ -4,16 +4,16 @@
   <a href="https://huggingface.co/neonforestmist/smolgpt-fables"><img src="assets/banner.png" alt="SmolGPT-Fables watercolor banner with butterflies" width="100%"></a>
 </p>
 
-<p align="center"><strong>A compact 1.71B-parameter model for writing structured one-to-six-scene fables.</strong></p>
-
 <p align="center">
   <a href="https://huggingface.co/neonforestmist/smolgpt-fables"><img src="https://img.shields.io/badge/Hugging%20Face-Model-FFD21E?logo=huggingface&logoColor=black" alt="Hugging Face model"></a>
   <a href="https://huggingface.co/spaces/neonforestmist/SmolGPT-Fable-Studio"><img src="https://img.shields.io/badge/Live-ZeroGPU%20Demo-22c55e?logo=huggingface&logoColor=white" alt="Live ZeroGPU demo"></a>
-  <a href="https://huggingface.co/neonforestmist/smolgpt-fables-coreml"><img src="https://img.shields.io/badge/iPhone-Core%20ML-111827?logo=apple&logoColor=white" alt="iPhone Core ML companion"></a>
+  <a href="https://github.com/neonforestmist/SmolGPT-Fables-iOS"><img src="https://img.shields.io/badge/iPhone-iOS%20App-111827?logo=apple&logoColor=white" alt="SmolGPT-Fables iOS app"></a>
   <a href="https://huggingface.co/datasets/neonforestmist/smolgpt-markdown-stories"><img src="https://img.shields.io/badge/Dataset-Training%20Stories-6b7280?logo=huggingface&logoColor=white" alt="Training stories dataset"></a>
   <a href="https://github.com/neonforestmist/SmolGPT-Fables/actions/workflows/ci.yml"><img src="https://github.com/neonforestmist/SmolGPT-Fables/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
   <a href="https://github.com/neonforestmist/SmolGPT-Fables/blob/main/LICENSE"><img src="https://img.shields.io/badge/Code-Apache%202.0-dc2626?logo=apache&logoColor=white" alt="Apache 2.0 license"></a>
 </p>
+
+<p align="center"><strong>A compact 1.71B-parameter model for writing structured one-to-six-scene fables.</strong></p>
 
 ## 1. Choose how to run it
 
