@@ -10,7 +10,7 @@
 <a href="https://github.com/neonforestmist/SmolGPT-Fables"><img src="./assets/source-code.svg" width="162" height="44" alt="Source code"></a>
 <a href="https://huggingface.co/datasets/neonforestmist/smolgpt-markdown-stories"><img src="./assets/training-stories.svg" width="162" height="44" alt="Training stories"></a><br>
 <a href="https://github.com/neonforestmist/SmolGPT-Fables-iOS"><img src="./assets/ios-app.svg" width="162" height="44" alt="iOS app"></a>
-<a href="https://huggingface.co/neonforestmist/smolgpt-fables/tree/main"><img src="./assets/core-ml-int4.svg" width="162" height="44" alt="Core ML INT4"></a>
+<a href="https://huggingface.co/neonforestmist/smolgpt-fables/tree/main/coreml"><img src="./assets/core-ml-int4.svg" width="162" height="44" alt="Core ML INT4"></a>
 <a href="https://github.com/neonforestmist/SmolGPT-Fables/actions/workflows/ci.yml"><img src="./assets/quality-checks.svg" width="162" height="44" alt="Quality checks"></a>
 <a href="https://raw.githubusercontent.com/neonforestmist/SmolGPT-Fables/main/LICENSE"><img src="./assets/apache-2-0.svg" width="162" height="44" alt="Apache 2.0"></a>
 </p>
