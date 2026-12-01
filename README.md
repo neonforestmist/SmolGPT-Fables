@@ -5,12 +5,14 @@
 </p>
 
 <p align="center">
-  <a href="https://huggingface.co/neonforestmist/smolgpt-fables"><img src="https://img.shields.io/badge/Hugging%20Face-Model-FFD21E?logo=huggingface&logoColor=black" alt="Hugging Face model"></a>
-  <a href="https://huggingface.co/spaces/neonforestmist/SmolGPT-Fable-Studio"><img src="https://img.shields.io/badge/Live-ZeroGPU%20Demo-22c55e?logo=huggingface&logoColor=white" alt="Live ZeroGPU demo"></a>
-  <a href="https://github.com/neonforestmist/SmolGPT-Fables-iOS"><img src="https://img.shields.io/badge/iPhone-iOS%20App-111827?logo=apple&logoColor=white" alt="SmolGPT-Fables iOS app"></a>
-  <a href="https://huggingface.co/datasets/neonforestmist/smolgpt-markdown-stories"><img src="https://img.shields.io/badge/Dataset-Training%20Stories-6b7280?logo=huggingface&logoColor=white" alt="Training stories dataset"></a>
-  <a href="https://github.com/neonforestmist/SmolGPT-Fables/actions/workflows/ci.yml"><img src="https://github.com/neonforestmist/SmolGPT-Fables/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
-  <a href="https://github.com/neonforestmist/SmolGPT-Fables/blob/main/LICENSE"><img src="https://img.shields.io/badge/Code-Apache%202.0-dc2626?logo=apache&logoColor=white" alt="Apache 2.0 license"></a>
+<a href="https://huggingface.co/neonforestmist/smolgpt-fables/tree/main"><img src="./assets/model-files.svg" width="162" height="44" alt="Model files"></a>
+<a href="https://huggingface.co/spaces/neonforestmist/SmolGPT-Fable-Studio"><img src="./assets/open-studio.svg" width="162" height="44" alt="Open Studio"></a>
+<a href="https://github.com/neonforestmist/SmolGPT-Fables"><img src="./assets/source-code.svg" width="162" height="44" alt="Source code"></a>
+<a href="https://huggingface.co/datasets/neonforestmist/smolgpt-markdown-stories"><img src="./assets/training-stories.svg" width="162" height="44" alt="Training stories"></a><br>
+<a href="https://github.com/neonforestmist/SmolGPT-Fables-iOS"><img src="./assets/ios-app.svg" width="162" height="44" alt="iOS app"></a>
+<a href="https://huggingface.co/neonforestmist/smolgpt-fables/tree/main"><img src="./assets/core-ml-int4.svg" width="162" height="44" alt="Core ML INT4"></a>
+<a href="https://github.com/neonforestmist/SmolGPT-Fables/actions/workflows/ci.yml"><img src="./assets/quality-checks.svg" width="162" height="44" alt="Quality checks"></a>
+<a href="https://raw.githubusercontent.com/neonforestmist/SmolGPT-Fables/main/LICENSE"><img src="./assets/apache-2-0.svg" width="162" height="44" alt="Apache 2.0"></a>
 </p>
 
 <p align="center"><strong>A compact 1.71B-parameter model for writing structured one-to-six-scene fables.</strong></p>
@@ -47,8 +49,13 @@ generation length or sampling settings.
 | SmolGPT-Fables v1 Compact | 1.06 GB | `Q4_K_M` GGUF | llama.cpp-compatible runtimes |
 | SmolGPT-Fables v1 Apple | 0.96 GB | Core ML INT4 | Native Apple apps |
 
-The standard and GGUF files are published in the [main model repository](https://huggingface.co/neonforestmist/smolgpt-fables).
-The Apple package and tokenizer assets are published separately in the [Core ML repository](https://huggingface.co/neonforestmist/smolgpt-fables-coreml).
+Get all three formats from the [SmolGPT-Fables model files](https://huggingface.co/neonforestmist/smolgpt-fables/tree/main).
+For the Apple build, download the complete Core ML package and tokenizer files without downloading the BF16 or GGUF weights:
+
+```bash
+hf download neonforestmist/smolgpt-fables --include 'coreml/*' '*.json' 'merges.txt' --local-dir SmolGPT-Fables-Apple
+```
+
 All three variants represent the same 1.71B-parameter SmolGPT-Fables v1 model.
 
 ## 4. Evaluation
@@ -127,8 +134,8 @@ and the reproducible runner is in
 
 ## 5. Core ML validation
 
-The separate Apple package passed the published conversion and numerical smoke
-checks in its [`coreml_manifest.json`](https://huggingface.co/neonforestmist/smolgpt-fables-coreml/blob/main/coreml/coreml_manifest.json):
+The Apple package passed the published conversion and numerical smoke
+checks in the [validation manifest](https://huggingface.co/neonforestmist/smolgpt-fables/blob/main/coreml/coreml_manifest.json):
 
 | Check | Result |
 |---|---:|
